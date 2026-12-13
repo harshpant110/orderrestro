@@ -1,7 +1,7 @@
 name: commit-check
 
 # Every pull request title and every commit on it must read `type(scope): summary`.
-# See CONTRIBUTING.md > Commit messages. Inputs reach the shell only through env vars.
+# Inputs reach the shell only through environment variables.
 on:
   pull_request:
     types: [opened, edited, synchronize, reopened]
@@ -50,7 +50,7 @@ jobs:
             check "commit" "$subject"
           done < <(git log --no-merges --format=%s "$BASE_SHA..$HEAD_SHA")
           if [ "$bad" -ne 0 ]; then
-            echo "See CONTRIBUTING.md > Commit messages for the format and examples."
+            echo "Required format: type(scope): summary — for example, fix(orders): correct tax rounding."
             exit 1
           fi
           echo "PR title and all commits follow the convention."

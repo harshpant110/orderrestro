@@ -1,10 +1,11 @@
 Nodedr OrderRestro
 Copyright (C) 2026 Raktim Ranjit
 
-Ownership as recorded in this repository (README.md, MAINTAINERS.md,
-CONTRIBUTING.md): project copyright is held by Raktim Ranjit. Every commit in the
-history is authored by Raktim Ranjit. Contributors keep the copyright in their
-own contributions and license them under the same terms (see CONTRIBUTING.md).
+The original OrderRestro project and its inherited code are copyrighted
+by Raktim Ranjit and other respective contributors, as applicable. This fork
+retains those original copyright notices. Copyright in new, independently
+created modifications belongs to their respective authors. No ownership of
+inherited code is claimed by the fork maintainer.
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU Affero General Public License as published by the Free
