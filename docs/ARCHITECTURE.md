@@ -26,7 +26,7 @@ dynamically instead of being statically prerendered or shared-cached. This is re
 to keep each document's script nonces aligned with its response policy. Immutable
 build assets remain cacheable. The policy stays **report-only** during rollout;
 bounded, sanitized reports go to a same-origin web route without a database dependency.
-See [WEB-CSP.md](docs/WEB-CSP.md) for compatibility exceptions, the rendering cost,
+See [WEB-CSP.md](WEB-CSP.md) for compatibility exceptions, the rendering cost,
 reverse-proxy/cache requirements and the checks needed before enforcement.
 
 ## Why NestJS over the Express pattern `nodedr-pos` uses

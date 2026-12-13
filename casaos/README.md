@@ -51,7 +51,7 @@ convention CasaOS's own backup/restore UI expects for every other app.
 
 Unlike sibling project [nodedr-pos](https://github.com/Raktim94/nodedr-pos)
 (SQLite, two containers), this app uses Postgres for concurrency across
-500+ tables/100+ staff — see the main [ARCHITECTURE.md](../ARCHITECTURE.md).
+500+ tables/100+ staff — see the main [ARCHITECTURE.md](../docs/ARCHITECTURE.md).
 The manifest declares `main: web` since that's the browsable service;
 `postgres` and `backend` are helper containers CasaOS never opens directly.
 

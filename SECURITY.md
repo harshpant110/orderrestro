@@ -49,5 +49,5 @@ volume, social engineering, and issues requiring an already-compromised server.
   settings can set them, and the printer test result shows whether the address answered.
 
 ## Past audits
-See [`SECURITY-AUDIT-REPORT.md`](./SECURITY-AUDIT-REPORT.md) (August 2026), [`docs/AUDIT-2026-11.md`](./docs/AUDIT-2026-11.md) and
+See [`SECURITY-AUDIT-REPORT.md`](./docs/SECURITY-AUDIT-REPORT.md) (August 2026), [`docs/AUDIT-2026-11.md`](./docs/AUDIT-2026-11.md) and
 [`docs/SECURITY-AUDIT-SKILL-RUN-1.md`](./docs/SECURITY-AUDIT-SKILL-RUN-1.md) (November 2026) for findings and fixes.

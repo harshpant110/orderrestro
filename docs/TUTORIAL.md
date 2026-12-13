@@ -22,7 +22,7 @@ cd nodedr-restaurant-pos
 ./install.sh
 ```
 
-Open `http://<that machine's IP>:1995` from any till or tablet on the same network. On Windows use `quickstart.ps1`. On **CasaOS / ZimaOS**, install from the compose manifest in [`casaos/`](./casaos/README.md); pre-built amd64 and arm64 images are published, so nothing is compiled.
+Open `http://<that machine's IP>:1995` from any till or tablet on the same network. On Windows use `quickstart.ps1`. On **CasaOS / ZimaOS**, install from the compose manifest in [`casaos/`](../casaos/README.md); pre-built amd64 and arm64 images are published, so nothing is compiled.
 
 > Using it over HTTPS (a tunnel or reverse proxy)? Set `COOKIE_SECURE=true` in `.env`, or login will appear to succeed and then fail with "Unauthorized".
 
@@ -30,12 +30,12 @@ Open `http://<that machine's IP>:1995` from any till or tablet on the same netwo
 
 The first time you open the app, **Sign up** creates your restaurant and the owner account. After that, **Sign in** with the same email.
 
-Review **Regional settings** during signup. A browser configured for Brazilian Portuguese can suggest Brazil and BRL. An Italian (Italy) device suggests Italy and EUR, while Italian (Switzerland) suggests Switzerland and CHF. The time zone comes separately from the device. A language without a country, such as `pt`, leaves the country open. Choose the currency yourself if several currencies circulate in that country, and confirm the first branch’s tax regime. Staff and guests can use different interface languages while viewing prices in the restaurant’s currency. [View the Italian signup screen](docs/screenshots/tutorial/signup-italian.webp).
+Review **Regional settings** during signup. A browser configured for Brazilian Portuguese can suggest Brazil and BRL. An Italian (Italy) device suggests Italy and EUR, while Italian (Switzerland) suggests Switzerland and CHF. The time zone comes separately from the device. A language without a country, such as `pt`, leaves the country open. Choose the currency yourself if several currencies circulate in that country, and confirm the first branch’s tax regime. Staff and guests can use different interface languages while viewing prices in the restaurant’s currency. [View the Italian signup screen](screenshots/tutorial/signup-italian.webp).
 
 <table>
 <tr>
-<td><img src="docs/screenshots/tutorial/signup.png" alt="Create your restaurant"></td>
-<td><img src="docs/screenshots/tutorial/login.png" alt="Sign in"></td>
+<td><img src="screenshots/tutorial/signup.png" alt="Create your restaurant"></td>
+<td><img src="screenshots/tutorial/login.png" alt="Sign in"></td>
 </tr>
 </table>
 
@@ -43,12 +43,12 @@ You land on the **Dashboard**: today's revenue, orders, occupied tables, kitchen
 
 On desktop, navigation starts as a compact icon rail. The icons are links: click one to go straight to that page. The menu never opens by itself. Use **Expand navigation** in the top bar to keep it open, or **Collapse navigation** to return to the compact rail. This choice is remembered in the same browser across page changes and reloads. Below the desktop breakpoint, **Open navigation** opens a temporary drawer without changing that preference.
 
-![Dashboard](docs/screenshots/tutorial/dashboard.png)
+![Dashboard](screenshots/tutorial/dashboard.png)
 
 <table>
 <tr>
-<td><img src="docs/screenshots/tutorial/dashboard-dark.png" alt="Dashboard in dark mode"></td>
-<td><img src="docs/screenshots/tutorial/dashboard-mobile.png" alt="Dashboard on a phone" width="260"></td>
+<td><img src="screenshots/tutorial/dashboard-dark.png" alt="Dashboard in dark mode"></td>
+<td><img src="screenshots/tutorial/dashboard-mobile.png" alt="Dashboard on a phone" width="260"></td>
 </tr>
 </table>
 
@@ -58,12 +58,12 @@ Then open **Settings** and do these once:
 2. **This branch**: edit the country, address, phone, tax registration number and **tax regime** (India GST, US Sales Tax, EU VAT, Spain IVA or Custom), and choose whether menu prices include tax.
 3. **Staff** and **Roles**: one account per person, each with only the permissions they need.
 
-![Settings](docs/screenshots/tutorial/settings.png)
+![Settings](screenshots/tutorial/settings.png)
 
 <table>
 <tr>
-<td><img src="docs/screenshots/tutorial/settings-staff.png" alt="Staff"></td>
-<td><img src="docs/screenshots/tutorial/settings-roles.png" alt="Roles and permissions"></td>
+<td><img src="screenshots/tutorial/settings-staff.png" alt="Staff"></td>
+<td><img src="screenshots/tutorial/settings-roles.png" alt="Roles and permissions"></td>
 </tr>
 </table>
 
@@ -73,10 +73,10 @@ Open each from the sidebar and press **Add**.
 
 | Add this | Why | Screenshot |
 | --- | --- | --- |
-| **Menu**: categories, items, modifier groups (size, spice, add-ons) and combos | What the POS and the QR menu sell | ![Menu](docs/screenshots/tutorial/menu.png) |
-| **Tables**: floors and tables, with a printable **QR code** per table | Dine-in orders, and guests ordering from their phone | ![Tables](docs/screenshots/tutorial/tables.png) |
-| **Customers**: name, phone, allergies, birthday | Loyalty points, gift cards and repeat-visit history | ![Customers](docs/screenshots/tutorial/customers.png) |
-| **Reservations**: bookings and a waitlist | Know who is coming, and when | ![Reservations](docs/screenshots/tutorial/reservations.png) |
+| **Menu**: categories, items, modifier groups (size, spice, add-ons) and combos | What the POS and the QR menu sell | ![Menu](screenshots/tutorial/menu.png) |
+| **Tables**: floors and tables, with a printable **QR code** per table | Dine-in orders, and guests ordering from their phone | ![Tables](screenshots/tutorial/tables.png) |
+| **Customers**: name, phone, allergies, birthday | Loyalty points, gift cards and repeat-visit history | ![Customers](screenshots/tutorial/customers.png) |
+| **Reservations**: bookings and a waitlist | Know who is coming, and when | ![Reservations](screenshots/tutorial/reservations.png) |
 
 ### Pause a dish during service
 
@@ -84,9 +84,9 @@ If the next tray of lasagna will be ready in half an hour, open **Menu** for the
 
 The POS, table QR menu and kiosk show when the dish returns. It becomes available automatically at that time. If the kitchen is ready sooner, choose **Resume sales** in Menu. Staff can still settle orders that already include the dish.
 
-At shift change, open [**Menu → Paused**](docs/screenshots/menu-paused-list-en.png) to see every paused dish at the selected branch, with the earliest return first. On a phone, choose [**Paused** in the category picker](docs/screenshots/menu-paused-list-mobile-en.png). The count and list update when a pause expires or you resume sales early.
+At shift change, open [**Menu → Paused**](screenshots/menu-paused-list-en.png) to see every paused dish at the selected branch, with the earliest return first. On a phone, choose [**Paused** in the category picker](screenshots/menu-paused-list-mobile-en.png). The count and list update when a pause expires or you resume sales early.
 
-See the [manager's pause dialog](docs/screenshots/menu-pause-editor-en.png), the [cashier's screen](docs/screenshots/menu-pause-pos-en.png) and the [guest's QR menu](docs/screenshots/menu-pause-qr-en.png).
+See the [manager's pause dialog](screenshots/menu-pause-editor-en.png), the [cashier's screen](screenshots/menu-pause-pos-en.png) and the [guest's QR menu](screenshots/menu-pause-qr-en.png).
 
 ## 4. Take an order
 
@@ -96,8 +96,8 @@ See the [manager's pause dialog](docs/screenshots/menu-pause-editor-en.png), the
 
 <table>
 <tr>
-<td><img src="docs/screenshots/tutorial/pos-modifiers.png" alt="Modifier picker"></td>
-<td><img src="docs/screenshots/tutorial/pos-cart.png" alt="Cart"></td>
+<td><img src="screenshots/tutorial/pos-modifiers.png" alt="Modifier picker"></td>
+<td><img src="screenshots/tutorial/pos-cart.png" alt="Cart"></td>
 </tr>
 </table>
 
@@ -105,15 +105,15 @@ You do not have to take payment straight away. Tap **Back** to serve another tab
 
 The checkout panel handles discounts, coupons, loyalty points, gift cards, tips and bill splitting. The server recalculates every amount, so the figure on the receipt is the figure that was charged.
 
-![Checkout](docs/screenshots/tutorial/pos-checkout.png)
+![Checkout](screenshots/tutorial/pos-checkout.png)
 
 **Orders** lists every order with its status and shows what each guest ordered and paid.
 
-![Orders](docs/screenshots/tutorial/orders.png)
+![Orders](screenshots/tutorial/orders.png)
 
 The till works on a phone too:
 
-![POS on a phone](docs/screenshots/tutorial/pos-mobile.png)
+![POS on a phone](screenshots/tutorial/pos-mobile.png)
 
 ## 5. Get paid with UPI
 
@@ -134,8 +134,8 @@ OrderRestro builds a standard UPI payment link for the **exact amount due**. The
 
 <table>
 <tr>
-<td><img src="docs/screenshots/tutorial/pos-checkout-upi.png" alt="UPI QR at checkout"></td>
-<td><img src="docs/screenshots/tutorial/customer-display-upi.png" alt="UPI QR on the customer display"></td>
+<td><img src="screenshots/tutorial/pos-checkout-upi.png" alt="UPI QR at checkout"></td>
+<td><img src="screenshots/tutorial/customer-display-upi.png" alt="UPI QR on the customer display"></td>
 </tr>
 </table>
 
@@ -143,8 +143,8 @@ When the payment is recorded, the till plays a **payment-received chime** and th
 
 <table>
 <tr>
-<td><img src="docs/screenshots/tutorial/pos-payment-done.png" alt="Payment recorded"></td>
-<td><img src="docs/screenshots/tutorial/customer-display-paid.png" alt="Thank you screen"></td>
+<td><img src="screenshots/tutorial/pos-payment-done.png" alt="Payment recorded"></td>
+<td><img src="screenshots/tutorial/customer-display-paid.png" alt="Thank you screen"></td>
 </tr>
 </table>
 
@@ -158,13 +158,13 @@ When the payment is recorded, the till plays a **payment-received chime** and th
 
 It shows a welcome screen when idle, the running order and total while you ring up, the UPI QR at payment, and a thank-you once paid.
 
-![Customer display, idle](docs/screenshots/tutorial/customer-display.png)
+![Customer display, idle](screenshots/tutorial/customer-display.png)
 
 ## 6. Kitchen display
 
 Open **Kitchen Display** (`/kds`) on a screen in the kitchen. Tickets appear in real time with a timer that warns after 15 minutes. Accept, mark preparing, then bump a ticket when it is ready. Use priority and reprint for rush orders and lost tickets.
 
-![Kitchen display](docs/screenshots/tutorial/kitchen-display.png)
+![Kitchen display](screenshots/tutorial/kitchen-display.png)
 
 ## 7. Staff, attendance and payroll
 
@@ -172,7 +172,7 @@ Open **Kitchen Display** (`/kds`) on a screen in the kitchen. Tickets appear in 
 
 Staff **clock in and out** from **Attendance** and can request leave. Managers see everyone's hours and can correct a missed punch.
 
-![Attendance](docs/screenshots/tutorial/attendance.png)
+![Attendance](screenshots/tutorial/attendance.png)
 
 ### Team: shifts, leave, payroll, performance
 
@@ -180,10 +180,10 @@ Staff **clock in and out** from **Attendance** and can request leave. Managers s
 
 | Tab | What it does | Screenshot |
 | --- | --- | --- |
-| **Schedule** | Weekly shifts per person. Clashing (overlapping) shifts are warned about. | ![Schedule](docs/screenshots/tutorial/team-schedule.png) |
-| **Leave** | Managers approve or reject requests. Approved **unpaid** leave is deducted from payroll. | ![Leave](docs/screenshots/tutorial/team-leave.png) |
-| **Payroll** | Set each person's pay (monthly or hourly), then run payroll for a period. | ![Payroll](docs/screenshots/tutorial/team-payroll.png) |
-| **Performance** | Sales and orders per staff member. | ![Performance](docs/screenshots/tutorial/team-performance.png) |
+| **Schedule** | Weekly shifts per person. Clashing (overlapping) shifts are warned about. | ![Schedule](screenshots/tutorial/team-schedule.png) |
+| **Leave** | Managers approve or reject requests. Approved **unpaid** leave is deducted from payroll. | ![Leave](screenshots/tutorial/team-leave.png) |
+| **Payroll** | Set each person's pay (monthly or hourly), then run payroll for a period. | ![Payroll](screenshots/tutorial/team-payroll.png) |
+| **Performance** | Sales and orders per staff member. | ![Performance](screenshots/tutorial/team-performance.png) |
 
 **Run payroll**:
 
@@ -202,22 +202,22 @@ known warnings remain visible while information is incomplete.
 
 QR and kiosk customers see a restricted summary, including selected options. Mobile snapshots are clearly treated
 as potentially stale. Empty lists never mean a dish is safe, and declarations do not rule out cross-contact. This
-workflow still needs professional/local validation before operational reliance. See the [allergen guide](docs/ALLERGENS.md)
+workflow still needs professional/local validation before operational reliance. See the [allergen guide](ALLERGENS.md)
 for permissions, examples, deadlines, supplier limitations and retained history.
 
 ## 8. Inventory
 
 **Inventory** tracks ingredients, with stock, reorder level and weighted-average cost.
 
-![Inventory](docs/screenshots/tutorial/inventory.png)
+![Inventory](screenshots/tutorial/inventory.png)
 
 | Screen | What it's for | Screenshot |
 | --- | --- | --- |
-| **Procurement** | Requests, quotations, invoices and payments to suppliers | ![Procurement](docs/screenshots/tutorial/inventory-procurement.png) |
-| **Purchase orders** | Order stock, then receive it with batch and expiry | ![Purchase orders](docs/screenshots/tutorial/inventory-purchase-orders.png) |
-| **Suppliers** | Contacts and terms | ![Suppliers](docs/screenshots/tutorial/inventory-suppliers.png) |
-| **Waste** | Log spoilage, deducted first-in-first-out at the real batch cost | ![Waste](docs/screenshots/tutorial/inventory-waste.png) |
-| **Transfers** | Move stock between branches | ![Transfers](docs/screenshots/tutorial/inventory-transfers.png) |
+| **Procurement** | Requests, quotations, invoices and payments to suppliers | ![Procurement](screenshots/tutorial/inventory-procurement.png) |
+| **Purchase orders** | Order stock, then receive it with batch and expiry | ![Purchase orders](screenshots/tutorial/inventory-purchase-orders.png) |
+| **Suppliers** | Contacts and terms | ![Suppliers](screenshots/tutorial/inventory-suppliers.png) |
+| **Waste** | Log spoilage, deducted first-in-first-out at the real batch cost | ![Waste](screenshots/tutorial/inventory-waste.png) |
+| **Transfers** | Move stock between branches | ![Transfers](screenshots/tutorial/inventory-transfers.png) |
 
 - A supplier invoice stays on record once you record a payment against it, including a partial payment. The payment remains linked to the invoice for reconciliation.
 - **Recipes** link menu items to ingredients. Stock deducts at checkout, and a shortfall never blocks a sale.
@@ -227,18 +227,18 @@ for permissions, examples, deadlines, supplier limitations and retained history.
 
 Open **Accounting**. It has eight tabs.
 
-![Accounting](docs/screenshots/tutorial/accounting.png)
+![Accounting](screenshots/tutorial/accounting.png)
 
 | Tab | What it does | Screenshot |
 | --- | --- | --- |
-| **Expenses** | Record spending. Mark "paid from till" to count it in cash close. | ![Expenses](docs/screenshots/tutorial/accounting-expenses.png) |
-| **Cash close** | Count the drawer at night. Shows expected cash and the variance. | ![Cash close](docs/screenshots/tutorial/accounting-cash-close.png) |
-| **Profit & loss** | Net sales − expenses − payroll, for any range. | ![Profit and loss](docs/screenshots/tutorial/accounting-profit-loss.png) |
-| **Balance sheet** | A snapshot of cash, inventory, unpaid supplier invoices and gift-card balances. A management view, **not** a statutory filing. | ![Balance sheet](docs/screenshots/tutorial/accounting-balance-sheet.png) |
-| **Budgets** | A monthly budget per expense category, with spending against it. | ![Budgets](docs/screenshots/tutorial/accounting-budgets.png) |
-| **Bank** | Import a bank statement CSV and match it to expenses. | ![Bank](docs/screenshots/tutorial/accounting-bank.png) |
-| **GST** | Tax summary by rate. | ![GST](docs/screenshots/tutorial/accounting-gst.png) |
-| **Branches** | Sales, open orders, low stock and inventory value across locations. | ![Branches](docs/screenshots/tutorial/accounting-branches.png) |
+| **Expenses** | Record spending. Mark "paid from till" to count it in cash close. | ![Expenses](screenshots/tutorial/accounting-expenses.png) |
+| **Cash close** | Count the drawer at night. Shows expected cash and the variance. | ![Cash close](screenshots/tutorial/accounting-cash-close.png) |
+| **Profit & loss** | Net sales − expenses − payroll, for any range. | ![Profit and loss](screenshots/tutorial/accounting-profit-loss.png) |
+| **Balance sheet** | A snapshot of cash, inventory, unpaid supplier invoices and gift-card balances. A management view, **not** a statutory filing. | ![Balance sheet](screenshots/tutorial/accounting-balance-sheet.png) |
+| **Budgets** | A monthly budget per expense category, with spending against it. | ![Budgets](screenshots/tutorial/accounting-budgets.png) |
+| **Bank** | Import a bank statement CSV and match it to expenses. | ![Bank](screenshots/tutorial/accounting-bank.png) |
+| **GST** | Tax summary by rate. | ![GST](screenshots/tutorial/accounting-gst.png) |
+| **Branches** | Sales, open orders, low stock and inventory value across locations. | ![Branches](screenshots/tutorial/accounting-branches.png) |
 
 **Bank reconciliation**: download your statement as **CSV** (a date, a description and either one `amount` column, negative for money out, or `debit` and `credit` columns). In **Accounting → Bank**, choose **Import bank statement**. Money-out lines are auto-matched to expenses with the same amount within 5 days. Press **Match** to pick one yourself or **Ignore** for lines you do not track. Importing the same file twice is safe.
 
@@ -248,7 +248,7 @@ Open **Accounting**. It has eight tabs.
 
 **See every bill of a day:** open **Daily sales** and click the day, or choose **All bills (day book)**. Click a bill to open it. An admin can use their password to delete an eligible finished bill, such as an unpaid cancellation. A recorded payment or refund, a gateway operation awaiting confirmation or review, a successful gateway operation, or a VERI*FACTU record protects the bill. Use **Refund** to correct a paid sale. In **Orders → History**, a protected bill keeps the entire selection in history if you try to delete several at once.
 
-![Reports](docs/screenshots/tutorial/reports.png)
+![Reports](screenshots/tutorial/reports.png)
 
 ### Email a report on a schedule
 
@@ -258,7 +258,7 @@ Open **Accounting**. It has eight tabs.
 
 Reports go out at 06:00 branch time: daily covers yesterday, weekly goes on Monday for the previous 7 days, and monthly goes on the 1st for the previous month. **Send now** tests a schedule straight away.
 
-![Reports, full page with the schedule panel](docs/screenshots/tutorial/reports-full.png)
+![Reports, full page with the schedule panel](screenshots/tutorial/reports-full.png)
 
 ## 11. The other screens
 
@@ -275,32 +275,32 @@ Reports go out at 06:00 branch time: daily covers yesterday, weekly goes on Mond
 
 <table>
 <tr>
-<td><img src="docs/screenshots/tutorial/marketing-coupons.png" alt="Coupons"></td>
-<td><img src="docs/screenshots/tutorial/marketing-happy-hour.png" alt="Happy hour"></td>
+<td><img src="screenshots/tutorial/marketing-coupons.png" alt="Coupons"></td>
+<td><img src="screenshots/tutorial/marketing-happy-hour.png" alt="Happy hour"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/tutorial/marketing-campaigns.png" alt="Campaigns"></td>
-<td><img src="docs/screenshots/tutorial/delivery.png" alt="Delivery"></td>
+<td><img src="screenshots/tutorial/marketing-campaigns.png" alt="Campaigns"></td>
+<td><img src="screenshots/tutorial/delivery.png" alt="Delivery"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/tutorial/operations.png" alt="Operations"></td>
-<td><img src="docs/screenshots/tutorial/settings-audit-log.png" alt="Audit log"></td>
+<td><img src="screenshots/tutorial/operations.png" alt="Operations"></td>
+<td><img src="screenshots/tutorial/settings-audit-log.png" alt="Audit log"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/tutorial/settings-backup.png" alt="Backup"></td>
-<td><img src="docs/screenshots/tutorial/settings-security.png" alt="Security"></td>
+<td><img src="screenshots/tutorial/settings-backup.png" alt="Backup"></td>
+<td><img src="screenshots/tutorial/settings-security.png" alt="Security"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/tutorial/settings-api-keys.png" alt="API keys"></td>
-<td><img src="docs/screenshots/tutorial/settings-webhooks.png" alt="Webhooks"></td>
+<td><img src="screenshots/tutorial/settings-api-keys.png" alt="API keys"></td>
+<td><img src="screenshots/tutorial/settings-webhooks.png" alt="Webhooks"></td>
 </tr>
 </table>
 
-![Updates](docs/screenshots/tutorial/settings-updates.png)
+![Updates](screenshots/tutorial/settings-updates.png)
 
 ## 12. Connect other systems
 
-OrderRestro has a REST API (`/api/v1`, docs at `/api/docs`), API keys, webhooks and an MCP server. See [docs/integrations-api.md](docs/integrations-api.md).
+OrderRestro has a REST API (`/api/v1`, docs at `/api/docs`), API keys, webhooks and an MCP server. See [integrations-api.md](integrations-api.md).
 
 ## Troubleshooting
 
@@ -319,7 +319,7 @@ Open **Settings → Backup** to download a copy of the database and uploads, or 
 
 Once the bucket is connected, choose **Edit schedule**. For example, select **Weekly**, **Sunday**, **03:00**, **America/Sao_Paulo**, and **4 copies**. Choose **Save schedule** to see the next run in that time zone.
 
-See the [schedule editor](docs/screenshots/backup-schedule-en.png) and the [saved weekly schedule](docs/screenshots/backup-schedule-saved-en.png).
+See the [schedule editor](screenshots/backup-schedule-en.png) and the [saved weekly schedule](screenshots/backup-schedule-saved-en.png).
 
 You can also run backups daily, monthly, or every few days. If you choose the 31st, shorter months use their last day. Existing interval schedules keep working. Test a restore on a separate installation before you need one.
 

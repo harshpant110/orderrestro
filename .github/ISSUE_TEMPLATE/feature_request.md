@@ -7,7 +7,7 @@ assignees: ""
 ---
 
 **Which part of the project does this touch?**
-Check `PROJECT.md`'s 20-module scope and `ROADMAP.md`'s phases first — is
+Check `docs/PROJECT.md`'s 20-module scope and `docs/ROADMAP.md`'s phases first — is
 this already planned, and if so, in which phase? Link it here.
 
 **What problem does this solve?**
@@ -16,9 +16,9 @@ nice to have."
 
 **Proposed solution**
 What you'd build, at whatever level of detail you have. If it changes an
-already-recorded architecture decision (see `ARCHITECTURE.md`), say what
+already-recorded architecture decision (see `docs/ARCHITECTURE.md`), say what
 changes and why — big proposals like that are better as a GitHub
-Discussion first (see `CONTRIBUTING.md`).
+Discuss major architectural changes before implementation.
 
 **Alternatives considered**
 Anything else you thought about and why you didn't go with it.
